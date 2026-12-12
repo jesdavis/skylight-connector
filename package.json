@@ -1,0 +1,21 @@
+{
+  "name": "skylight-connector",
+  "version": "1.0.0",
+  "description": "Hosts skylight-mcp for claude.ai custom connectors",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "skylight-mcp": "^1.8.0"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "private": true
+}
